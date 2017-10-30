@@ -6,6 +6,8 @@ cd to the directory where there is json file. and then write following mongoimpo
 
 mongoimport --db <db-name> --collection <coll-name> --type json --file seed.json --jsonArray
 
+mongoimport --db apuBase --collection restaurants --drop --file BengaliDictionary.json --jsonArray
+
 
 Other Helpful link:
 
